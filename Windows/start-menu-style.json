@@ -1,0 +1,4 @@
+{
+  "controlStyles[0].target": "StartDocked.AppListView#NavigationPanePlacesListView",
+  "controlStyles[0].styles[0]": "Footer:=<HyperlinkButton x:Name=\"DualBootBridgeMac\" AutomationProperties.Name=\"重启到 macOS\" ToolTipService.ToolTip=\"重启到 macOS\" NavigateUri=\"dualbootbridge://restart/macos\" Width=\"40\" Height=\"40\" MinWidth=\"0\" MinHeight=\"0\" Padding=\"0\" Margin=\"0\" HorizontalContentAlignment=\"Center\" VerticalContentAlignment=\"Center\" Foreground=\"{ThemeResource SystemControlForegroundBaseHighBrush}\"><PathIcon Data=\"M0,4 L13.8,4 L10.7,0.9 L11.6,0 L16,4.5 L11.6,9 L10.7,8.1 L13.8,5.2 L0,5.2 Z M16,12 L2.2,12 L5.3,15.1 L4.4,16 L0,11.5 L4.4,7 L5.3,7.9 L2.2,10.8 L16,10.8 Z\"/></HyperlinkButton>"
+}

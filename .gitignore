@@ -3,6 +3,11 @@
 __pycache__/
 *.py[cod]
 *.app/
+*.exe
+*.pdb
+*.lnk
+*.ico
+*.TMP
 *.efi
 *.img
 *.fd
@@ -13,6 +18,7 @@ __pycache__/
 *.BIN
 *.plist
 *.json
+!Windows/start-menu-style.json
 *.sha256
 DBNEXT.TXT
 EFI/
