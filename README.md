@@ -1,5 +1,7 @@
 # DualBoot Bridge
 
+![DualBoot Bridge 示意图，金门大桥日落背景下的 macOS 与 Windows 双向切换](docs/dualboot-bridge.png)
+
 在 macOS 菜单栏和 Windows 托盘中选择下一次启动的系统。两端都可以立即请求重启，也可以只记下目标，等下次开机再用。
 
 **适用于 Intel 双系统电脑和带本项目扩展的 OpenCanopy。** 这是一套实验性源码，需要将客户端和独立测试 EFI 绑定到同一台电脑。两端都保留系统原生的关机和重启功能。
