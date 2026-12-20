@@ -110,9 +110,9 @@ final class Delegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
     func applicationDidFinishLaunching(_ notification: Notification) {
         makeMenu()
-        item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
+        item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         item.button?.image = NSImage(systemSymbolName: "arrow.left.arrow.right.circle", accessibilityDescription: "双系统切换")
-        item.button?.title = " 双系统"
+        item.button?.imagePosition = .imageOnly
         item.button?.toolTip = "DualBoot Bridge · 选择下一次启动的系统"
         item.menu = menu
         if CommandLine.arguments.contains("--login"), [.notRegistered, .notFound].contains(SMAppService.mainApp.status) {
